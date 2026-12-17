@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bethelhem Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="nav">
+
+            <h2 class="logo" style="font-style: italic; text-shadow: 2px 2px 5px;">Bethelhem</h2>
+
+            <ul class="navLinks">
+
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contactSection">Contact</a></li>
+
+            </ul>
+
+            <button class="themeButton" id="themeButton"
+                aria-label="Change color theme">🌙</button>
+
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+
+        <div class="homeContent">
+
+            <div class="intro">
+
+                <h1>Welcome to my website, I'm</h1>
+
+                <h2>Bethelhem Tefera</h2>
+
+                <a href="#projects" class="primaryButton">
+                    View My Projects →
+                </a>
+
+            </div>
+
+            <div class="profilePhoto">
+
+                <img src="betty.jpg" alt="My Photo">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <main class="pageContent">
+
+        <section id="about" class="about">
+
+            <h2>About Me</h2>
+
+            <div class="line"></div>
+
+            <p>
+                Hi! I'm Bethelhem Tefera, a third-year Software Engineering
+                student at Bahir Dar University. I enjoy learning new things,
+                exploring technology, and improving my programming skills.
+            </p>
+
+        </section>
+
+        <section id="skills" class="skills">
+
+            <h2>My Skills</h2>
+
+            <div class="line"></div>
+
+            <div class="skillsList">
+
+                <div class="skill">
+                    <span class="html">5</span>
+                    <h3>HTML</h3>
+                </div>
+
+                <div class="skill">
+                    <span class="css"></span>
+                    <h3>CSS</h3>
+                </div>
+
+                <div class="skill">
+                    <span class="javascript"></span>
+                    <h3>JavaScript</h3>
+                </div>
+
+                <div class="skill">
+                    <span class="cpp"></span>
+                    <h3>C++</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <
+        <section id="projects" class="projects">
+
+            <h2>My Projects</h2>
+
+            <div class="line"></div>
+
+            <div class="projectList">
+
+                <div class="project">
+
+                    <span class="projectSymbol">🛒</span>
+
+                    <div>
+                        <h3>Online Shopping System</h3>
+                        <p>A system for online shopping.</p>
+                    </div>
+
+                </div>
+
+                <div class="project">
+
+                    <span class="projectSymbol">▦</span>
+
+                    <div>
+                        <h3>Simple Calculator</h3>
+                        <p>A simple calculator project.</p>
+                    </div>
+
+                </div>
+
+                <div class="project">
+
+                    <span class="projectSymbol">📖</span>
+
+                    <div>
+                        <h3>Library Management</h3>
+                        <p>A system to manage books.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contactSection" class="contactSection">
+
+            <h2>Contact Me</h2>
+
+            <div class="line"></div>
+
+            <div class="contact">
+
+                <div class="formBox">
+
+                    <form id="sendForm">
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Bethelhem Tefera"
+                            required
+                        >
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="betheltefera702@gmail.com"
+                            required
+                        >
+
+                        <textarea
+                            id="message"
+                            placeholder="Write your message..."
+                            required
+                        ></textarea>
+
+                        <button type="submit">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="contactItem">
+
+                    <span class="contactSymbol">✉</span>
+
+                    <div>
+                        <h3>Email</h3>
+                        <a href="mailto:betheltefera702@gmail.com">
+                            betheltefera702@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="contactItem">
+
+                    <span class="contactSymbol">➤</span>
+
+                    <div>
+                        <h3>Telegram</h3>
+                        <a href="https://t.me/Bethel2197">
+                            @Bethel2197
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="contactItem">
+
+                    <span class="contactSymbol">◎</span>
+
+                    <div>
+                        <h3>Instagram</h3>
+                        <a href="https://instagram.com/bethel91110">
+                            @bethel91110
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="contactItem">
+
+                    <span class="contactSymbol">●</span>
+
+                    <div>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/betheltefera702">
+                            @betheltefera702
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © 2026 Bethelhem Tefera. All Rights Reserved. ♥
+        </p>
+
+    </footer>
+
+    <button class="topButton" id="topButton"
+        aria-label="Back to top">↑</button>
+
+</body>
+</html>
